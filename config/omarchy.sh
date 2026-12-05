@@ -82,4 +82,7 @@ www.reddit.com"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 create_symlink "$SCRIPT_DIR/../files_to_copy/shell.json" "$HOME/.config/omarchy/shell.json"
 create_symlink "$SCRIPT_DIR/../files_to_copy/shell.toml" "$HOME/.config/omarchy/shell.toml"
+mkdir -p "$HOME/.config/omarchy/hooks/post-update.d"
+create_symlink "$SCRIPT_DIR/../files_to_copy/post-update-shell-hook.sh" "$HOME/.config/omarchy/hooks/post-update.d/shell-symlink.sh"
+omarchy-icons-set Original
 omarchy-restart-shell

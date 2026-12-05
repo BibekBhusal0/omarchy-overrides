@@ -13,7 +13,7 @@ bind(modKey "CTRL + Y", "omarchy-shell shell toggle bibek.ytdl", "Download youtu
 bind(modKey "ALT + P", "omarchy-shell shell toggle bibek.focusd", "Pomodoro popup")
 bind(modKey "SHIFT + E", confetti, "Confetti  🎉")
 bind(modKey "CTRL + SHIFT + E", "omarchy-shell shell toggle omarchy.elsewhen", "World clock")
-bind(modKey "SUPER_L", 'omarchy-shell shell toggle bibek.menu \'{"menu":"apps"}\'', "Apps")
+hl.bind("Super_L", hl.dsp.exec_cmd([[omarchy-shell shell toggle bibek.menu '{"menu":"apps"}']]), { release = true, description = "Apps" })
 bind(modKey "ALT + SPACE", 'omarchy-shell shell toggle bibek.menu \'{"menu":"apps"}\'', "Apps")
 bind(modKey "CTRL + V", clipboard, "Clipboard History")
 

@@ -34,7 +34,11 @@ omarchy-pkg-drop \
   spotify \
   spicetify-cli \
   nautilus \
-  nautilus-python
+  nautilus-python \
+  fantasi \
+  flowtunes \
+  folio \
+  pi-coding-agent
 
 echo "Omarchy chromium is being uninstalled make sure to change default browser"
 
@@ -43,3 +47,4 @@ remove_desktop_entry typora.desktop
 remove_desktop_entry Alacritty.desktop
 remove_desktop_entry signed.desktop
 remove_desktop_entry spotify.desktop
+remove_desktop_entry "Game Vibes.desktop"
