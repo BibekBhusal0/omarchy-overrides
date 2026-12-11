@@ -1,8 +1,21 @@
+local active_border_color = "#60b28d"
+local inactive_border_color = "#294c3c"
+
 hl.config {
   general = {
     gaps_in = 1,
     gaps_out = 1,
     border_size = 2,
+    col = {
+      active_border = active_border_color,
+      inactive_border = inactive_border_color,
+    },
+  },
+  group = {
+    col = {
+      border_active = active_border_color,
+      border_inactive = inactive_border_color,
+    },
   },
   decoration = {
     rounding = 5,
