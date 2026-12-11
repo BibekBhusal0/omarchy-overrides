@@ -31,6 +31,7 @@ write_to_file "$HOME/.config/tmux/tmux.conf" "source $SCRIPT_DIR/tmux.conf"
 
 # Dynamic theme for starship and tmux
 create_symlink "$SCRIPT_DIR/../files_to_copy/tmux-theme-hook.sh" "$HOME/.config/omarchy/hooks/theme-set.d/tmux.sh"
+create_symlink "$SCRIPT_DIR/../files_to_copy/opencode-theme-hook.sh" "$HOME/.config/omarchy/hooks/theme-set.d/opencode.sh"
 create_symlink "$SCRIPT_DIR/../files_to_copy/starship.toml.tpl" "$HOME/.config/omarchy/themed/starship.toml.tpl"
 STARSHIP_THEMED="$HOME/.local/state/omarchy/current/theme/starship.toml"
 if [ -f "$STARSHIP_THEMED" ]; then

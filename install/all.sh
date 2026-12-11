@@ -6,6 +6,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 bash "$SCRIPT_DIR/cursor-theme.sh"
 bash "$SCRIPT_DIR/my-bins.sh"
 bash "$SCRIPT_DIR/webapp.sh"
+bash "$SCRIPT_DIR/opencode-theme.sh"
 
 # Long-running but AUR-free: launch in parallel terminals
 omarchy-launch-terminal bash "$SCRIPT_DIR/herdr.sh" &>/dev/null &
