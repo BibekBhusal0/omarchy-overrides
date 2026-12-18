@@ -11,6 +11,8 @@ omarchy-pkg-aur-add \
 
 omarchy-pkg-add readest
 
+env -u BROWSER XDG_CURRENT_DESKTOP= xdg-settings set default-web-browser helium.desktop
+
 omarchy-install-dev-env node
 omarchy-install-dev-env bun
 omarchy-install-dev-env python
