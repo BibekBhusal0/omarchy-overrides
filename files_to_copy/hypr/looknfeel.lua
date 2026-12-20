@@ -44,3 +44,9 @@ hl.window_rule {
   border_size = 0,
   rounding = 0,
 }
+
+-- Keep terminals opaque instead of Omarchy's default 0.985/0.96 window opacity.
+hl.window_rule {
+  match = { tag = "terminal" },
+  opacity = "1 1",
+}
