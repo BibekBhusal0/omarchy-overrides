@@ -23,7 +23,7 @@ case "$ACTION" in
       PROFILE="lofi"
     fi
     ;;
-  ytm-rs|ytm|youtube)
+  ytm-rs|ytm|youtube|aeri)
     PROFILE="ytm-rs"
     ;;
   lofi)
@@ -36,7 +36,7 @@ esac
 
 case "$PROFILE" in
   ytm-rs)
-    MUSIC_DIR="${YTM_MUSIC_DIR:-$HOME/Music/ytm-rs}"
+    MUSIC_DIR="${YTM_MUSIC_DIR:-$HOME/Music/Aeri}"
     M3U="/tmp/cliamp-ytm-rs.m3u"
     ;;
   lofi|*)
